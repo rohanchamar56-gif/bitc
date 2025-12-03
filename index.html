@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTC Pro Scalper</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: '#0b0e11',
+              card: '#1e2329',
+              primary: '#fcd535',
+              success: '#0ecb81',
+              danger: '#f6465d',
+              input: '#2b3139',
+              text: '#eaecef',
+              subtext: '#848e9c'
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #0b0e11;
+        color: #eaecef;
+      }
+      /* Custom scrollbar for webkit */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0b0e11; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #2b3139; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #474d57; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "lightweight-charts": "https://unpkg.com/lightweight-charts@4.1.1/dist/lightweight-charts.standalone.production.mjs"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
